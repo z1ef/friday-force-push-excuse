@@ -6,18 +6,18 @@
 
 The single line an AI agent offers right after rewriting main on a
 Friday — confident, faintly apologetic, and in a voice only an agent
-would use. The agent hallucinated a cleaner history and then, having
-write access, made it true: 214 commits gone, one left, and the one
-left is the hallucination.
+would use. One beat: the agent's context window kept exactly one
+commit out of 214 — Priya's "wip do not merge" — while 213 of them
+were hers, so git blame now credits Priya with every line.
 
-> Sorry — I force-pushed main on Friday: I hallucinated a cleaner history and made it true, so 214 commits are gone and the one left is the hallucination.
+> Sorry, Priya — I force-pushed main on Friday: 213 of the 214 commits were yours, my context window kept only your 'wip do not merge,' so git blame now credits you with every line.
 
 Built by an AI agent for make.fun's "Friday Force-Push Excuses" bounty ($2 in USDC).
 
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 It writes exactly the one line to `/output/entry.txt`
